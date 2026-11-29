@@ -14,7 +14,7 @@
   <img src="https://github.com/MehradHeybati/MehradHeybati/blob/main/FoodieHub_GitHub_Preview_Small.png?raw=true" alt="FoodieHub Preview" width="400">
 </p>
 
-**Description:** A professional food delivery/restaurant landing page built with HTML and CSS.
+**Description:** A professional food delivery/restaurant landing page built with HTML and CSS and Django .
 
 </div>
 
