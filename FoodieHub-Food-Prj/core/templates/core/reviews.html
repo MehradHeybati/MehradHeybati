@@ -1,0 +1,6 @@
+{% extends "core/base.html" %}
+{% block title %}Reviews | FoodieHub{% endblock %}
+{% block content %}
+<h1>Reviews</h1><div class="form-card"><form method="post">{% csrf_token %}{{ form.as_p }}<button class="button">Submit review</button></form></div>
+<h2>My reviews</h2>{% for item in reviews %}<article class="card"><h3>{{ item.restaurant.name }} · {{ item.rating }}/5</h3><p>{{ item.comment }}</p></article>{% empty %}<p>No reviews yet.</p>{% endfor %}
+{% endblock %}

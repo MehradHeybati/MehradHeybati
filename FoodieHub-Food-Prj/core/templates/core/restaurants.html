@@ -1,0 +1,10 @@
+{% extends "core/base.html" %}
+{% block title %}Restaurants | FoodieHub{% endblock %}
+{% block content %}
+<h1>Restaurants</h1>
+<div class="grid">
+{% for restaurant in restaurants %}
+  <article class="card"><h2>{{ restaurant.name }}</h2><p>{{ restaurant.description }}</p><p>{{ restaurant.address }}</p><p>{{ restaurant.phone }}</p><a class="button" href="{% url 'add_order' %}">Place an order</a></article>
+{% empty %}<p>No restaurants available yet.</p>{% endfor %}
+</div>
+{% endblock %}

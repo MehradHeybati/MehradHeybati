@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}FoodieHub{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'core/style.css' %}">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="{% url 'home' %}">FoodieHub</a>
+  <nav>
+    <a href="{% url 'restaurants' %}">Restaurants</a>
+    <a href="{% url 'orders' %}">Orders</a>
+    <a href="{% url 'delivery' %}">Delivery</a>
+    <a href="{% url 'payments' %}">Payments</a>
+    <a href="{% url 'reviews' %}">Reviews</a>
+    <a href="{% url 'coupons' %}">Coupons</a>
+    {% if user.is_authenticated %}
+      <span class="welcome">Hi, {{ user.username }}</span>
+      <form class="inline" method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="navbutton">Log out</button></form>
+    {% else %}
+      <a href="{% url 'login' %}">Login</a>
+      <a href="{% url 'register' %}">Register</a>
+    {% endif %}
+  </nav>
+</header>
+<main class="container">
+  {% for message in messages %}<div class="message">{{ message }}</div>{% endfor %}
+  {% block content %}{% endblock %}
+</main>
+<footer>FoodieHub · Demo food ordering project</footer>
+</body>
+</html>

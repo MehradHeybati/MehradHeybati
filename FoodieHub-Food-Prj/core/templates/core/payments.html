@@ -1,0 +1,7 @@
+{% extends "core/base.html" %}
+{% block title %}Payments | FoodieHub{% endblock %}
+{% block content %}
+<h1>Payments</h1><p class="notice">Demo only: this form records a payment method but does not charge money.</p>
+<div class="form-card"><form method="post">{% csrf_token %}{{ form.as_p }}<button class="button">Save payment record</button></form></div>
+<h2>Payment history</h2>{% for item in payments %}<article class="card"><p>Order #{{ item.order_id }} · {{ item.amount }}</p><p>{{ item.payment_method }} · {{ item.payment_status }}</p></article>{% empty %}<p>No payments recorded.</p>{% endfor %}
+{% endblock %}

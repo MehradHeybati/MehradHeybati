@@ -1,0 +1,10 @@
+{% extends "core/base.html" %}
+{% block title %}Orders | FoodieHub{% endblock %}
+{% block content %}
+<h1>My orders</h1><a class="button" href="{% url 'add_order' %}">New order</a>
+<div class="grid">
+{% for order in orders %}
+<article class="card"><h3>{{ order.food_name }}</h3><p>Restaurant: {{ order.restaurant.name }}</p><p>Quantity: {{ order.quantity }}</p><p>Total: {{ order.total_price }}</p><p>Status: {{ order.status }}</p></article>
+{% empty %}<p>You have no orders yet.</p>{% endfor %}
+</div>
+{% endblock %}

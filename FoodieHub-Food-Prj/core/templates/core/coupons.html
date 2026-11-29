@@ -1,0 +1,8 @@
+{% extends "core/base.html" %}
+{% block title %}Coupons | FoodieHub{% endblock %}
+{% block content %}
+<h1>Active coupons</h1><div class="grid">
+{% for coupon in coupons %}<article class="card"><h2>{{ coupon.code }}</h2><p>{{ coupon.discount_percent }}% discount</p></article>
+{% empty %}<p>No active coupons right now.</p>{% endfor %}
+</div>
+{% endblock %}
