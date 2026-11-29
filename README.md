@@ -16,8 +16,6 @@
 
 **Description:** A professional food delivery/restaurant landing page built with HTML and CSS.
 
-[🔗 View Live Website](#) <!-- اینجا وقتی سایتت بالا آمد، لینک را جایگزین کن -->
-
 </div>
 
 
