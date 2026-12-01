@@ -8,7 +8,6 @@
 | **Login & Public Page** | **Login & Admin Page** |
 
 
-# 🚀 My Portfolio
 ### 🍔 FoodieHub Project
 <p align="center">
   <img src="https://github.com/MehradHeybati/MehradHeybati/blob/main/FoodieHub_GitHub_Preview_Small.png?raw=true" alt="FoodieHub Preview" width="400">
@@ -23,7 +22,7 @@
 
 <div>
 
-  # 🚀 My Portfolio(My Site)
+  # My Site
 <div align="center">
 
 | | |
