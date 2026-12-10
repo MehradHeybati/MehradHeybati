@@ -39,6 +39,32 @@
 
 </div>
 
+## 🌐 ارتباط با من | Connect Me
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/MehradHeybati">
+        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" width="135" height="42">
+      </a>
+      <a href="https://www.linkedin.com/in/mehrad-heybati-b70b07398/">
+        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="135" height="42">
+      </a>
+      <a href="https://x.com/Mehradheybati">
+        <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" width="100" height="42">
+      </a>
+      <a href="mailto:mehrad.heybati1990@gmail.com">
+        <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" width="125" height="42">
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+📞 Feel free to connect with me for programming discussions and new collaborations! 📞
+</p>
+
+
 </div>
 
 ---
